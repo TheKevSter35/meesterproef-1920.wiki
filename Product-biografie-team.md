@@ -1,4 +1,4 @@
-# Product biografie
+# Product biografie team
 
 De product biografie van elk teamlid is te vinden in de eigen wiki van elk teamlid:
 
