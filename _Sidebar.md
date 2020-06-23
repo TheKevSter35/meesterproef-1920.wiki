@@ -1,6 +1,6 @@
 [Week 1](https://github.com/TheKevSter35/meesterproef-1920/wiki/1.-Meesterproef-week-1)
 
-[Week 2](https://github.com/TheKevSter35/meesterproef-1920/wiki/2.-Meesterproef-week-2)
+[Week 2](https://github.com/TheKevSter35/meesterproef-1920/wiki/2.-Meesterproef--week-2)
 
 [Week 3](https://github.com/TheKevSter35/meesterproef-1920/wiki/3.-Meesterproef-week-3)
 
