@@ -5,3 +5,7 @@
 [Week 3](https://github.com/TheKevSter35/meesterproef-1920/wiki/3.-Meesterproef-week-3)
 
 [Week 4](https://github.com/TheKevSter35/meesterproef-1920/wiki/4.-Meesterproef-week-4)
+
+[Week 5](https://github.com/TheKevSter35/meesterproef-1920/wiki/5.-Meesterproef-week-5)
+
+[Reflection](https://github.com/TheKevSter35/meesterproef-1920/wiki/6.-Reflection)
