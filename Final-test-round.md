@@ -247,6 +247,10 @@ De vorgmeging vindt ze heel prettig. De begeleidende verhalen vindt ze ook heel 
 
 Dat er van te voren misschien al gekeken kan worden op welk niveau een persoon zit en vanuit dat niveau te beginnen. Bepaalde lastige woorden/termen uitgelegd worden. Ze zou ook graag willen dat bepaalde afbeeldingen groter zijn zodat de teksten beter te lezen zijn. 
 
+
+***
+
+
 ### Tester: Marjolein punten 75p, 50p, 100p = 225p
 
 **Wat denkt de gebruiker op deze pagina?** 
