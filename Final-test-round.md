@@ -48,7 +48,8 @@ Heb jezelf nog ideeen die je nog eventueel in de app terug zou willlen zien?
 ***
 
 
-### Tester: AD Punten :160
+### Tester: AD 
+Punten :160
 
 **Pagina: Intro pagina 1**
 
@@ -251,7 +252,8 @@ Dat er van te voren misschien al gekeken kan worden op welk niveau een persoon z
 ***
 
 
-### Tester: Marjolein punten 75p, 50p, 100p = 225p
+### Tester: Marjolein 
+punten 75p, 50p, 100p = 225p
 
 **Wat denkt de gebruiker op deze pagina?** 
 
@@ -304,7 +306,8 @@ het ziet goed uit de app. overzichtelijk.
 ***
 
 
-### Tester: Lianne punten: 50p, 70p, 100p
+### Tester: Lianne 
+punten: 50p, 70p, 100p
 
 **Pagina: Intro pagina 1**
 
